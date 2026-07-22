@@ -73,7 +73,7 @@ Timestamp
 Issue details
 Separator lines
 
-🧪 Testing Checklist
+Testing Checklist
 Add issue
 Edit issue
 Delete issue
